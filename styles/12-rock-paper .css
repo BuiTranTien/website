@@ -1,0 +1,35 @@
+body{
+        background-color: black;
+        color: white;
+        font-family: Arial;
+      }
+      .title{
+        font-size: 30px;
+        font-weight: bold;
+      }
+      .move-icon{
+        height: 50px;
+        
+      }
+      .move-button{
+        background-color: transparent;
+        border: none;
+      }
+      
+      .result{
+        font-size: 25px;
+        font-weight: bold;
+        margin-top: 50px;
+      }
+      .score{
+        margin-top: 60px;
+      }
+      .reset-button,
+      .auto-button{
+        background-color: white;
+        border: none;
+        font-size: 20px;
+        padding: 8px 15px;
+        cursor: pointer;
+      }
+      
